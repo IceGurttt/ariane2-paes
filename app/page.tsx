@@ -138,11 +138,11 @@ export default function ArianePaesEDoces() {
         <div style={{
           position: 'absolute', inset: 0,
           backgroundImage: "url('/loja.png')",
-          backgroundSize: 'cover', backgroundPosition: 'center',
+          backgroundSize: 'cover', backgroundPosition: 'center top',
         }} />
         <div style={{
           position: 'absolute', inset: 0,
-          background: 'linear-gradient(90deg, rgba(18,9,5,0.97) 0%, rgba(18,9,5,0.82) 35%, rgba(18,9,5,0.3) 70%, rgba(18,9,5,0.1) 100%)',
+          background: 'linear-gradient(to right, rgba(18,9,5,0.88) 0%, rgba(18,9,5,0.55) 50%, rgba(18,9,5,0.15) 100%)',
         }} />
         <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, height: 160, background: 'linear-gradient(to top, var(--dark), transparent)' }} />
 
